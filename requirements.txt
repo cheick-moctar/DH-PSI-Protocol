@@ -1,0 +1,15 @@
+# DH-PSI — Dependencies
+# All core modules are part of the Python standard library.
+# No pip installation needed to run the protocol.
+
+# Standard library used (no install required):
+# - hashlib     (SHA-256 hashing)
+# - os          (os.urandom for cryptographic entropy)
+# - secrets     (secure random number generation)
+# - math        (gcd for blinding factor validation)
+# - time        (benchmarking)
+# - random      (shuffle for padding)
+
+# Only needed if you want to run the Jupyter notebook:
+jupyter>=1.0.0
+notebook>=6.0.0
